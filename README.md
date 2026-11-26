@@ -1,6 +1,5 @@
 <h1 align="center">
-  <img
-src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32" /> Hey there! I'm <a href="https://github.com/livrasand" target="_blank">@livrasand</a>
+  <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32" /> Hey there! I'm <a href="https://github.com/livrasand" target="_blank">@livrasand</a>
 
 <p align="center" style="margin: -20px 0 30px">
   <a href="https://dev.to/livrasand" target="_blank" style="margin-right:10px">
@@ -51,11 +50,18 @@ src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32
       <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/gitea.svg" alt="gitea" height="22px" width="22px" />
     </picture>
   </a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/livrasand" target="_blank" style="margin-right:10px">
+    <picture>
+      <source srcset="https://cdn.simpleicons.org/x/FFFFFF" media="(prefers-color-scheme: dark)" />
+      <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/x.svg" alt="x" height="18px" width="18px" />
+    </picture>
+  </a>
 </p>
 
 </h1>
 
-I'm livrasand, fullstack developer from <img src="https://cdn-icons-png.flaticon.com/128/8635/8635653.png" width="13"/> <b>127.0.0.EARTH</b>, currently working on [gitGost](https://github.com/livrasand/gitGost) and open-source projects that prioritize privacy and cybersecurity.
+I'm livrasand, fullstack developer from <img src="https://cdn-icons-png.flaticon.com/128/8635/8635653.png" width="13"/> <b>127.0.0.EARTH</b>, I build privacy-first tools for human sovereignty: from [gitGost](https://github.com/livrasand/gitGost) _(anonymous Git collaboration)_ to [Espresso](https://github.com/livrasand/espresso) _(a Git server on an ESP32)_. I love open-source projects that prioritize privacy, security and self-hosting. I don't track users, I don't write AI slop, and I build the alternatives I want to see in the world. I drink a lot of coffee and refuse to let the web become a place where we only rent software instead of owning it. ☕
 
 <picture>
   <source
