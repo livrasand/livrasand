@@ -85,11 +85,19 @@ I'm livrasand, fullstack developer from <img src="https://cdn-icons-png.flaticon
   />
 </picture>
 
+<br/>
+<br/>
 
-<p align="right">
-  <img height="235em" src="https://github-stats-extended.vercel.app/api/top-langs?username=livrasand&layout=compact&langs_count=20&theme=transparent" align="right"/>
-</p>
+Different problems call for different tools. Here's where each of my projects fits:
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=livrasand&hide_border=true&theme=transparent" />
+| Project | Use it when... |
+|:--|:--|
+| [**gitGost**](https://github.com/livrasand/gitGost) | You want to browse GitHub, GitLab, or other development platforms _anonymously_, interact with repositories, and create issues and pull requests—all without needing to create accounts or unnecessarily expose your identity. |
+| [**Espresso**](https://github.com/livrasand/espresso) | You need a lightweight, self-hosted Git platform that gives you _complete_ control over your privacy. It is an ideal solution for when you cannot—or do not want to—pay for a monthly VPS or purchase hardware more expensive than an ESP32. |
+| [**Updainium**](https://github.com/livrasand/Updainium) | You want to install and update desktop applications from _virtually_ any source, without relying on centralized app stores—giving you back control over your privacy. |
+| [**Strata**](https://github.com/livrasand/Strata) | You need a simple key-value database that can grow alongside your application, without database costs becoming an issue. While it might seem like _"reinventing the wheel"_, it is actually an excellent option when you take into account costs, limitations, and privacy. |
+| [**Browseraptor**](https://github.com/livrasand/Browseraptor) | You want to control which browser opens your links, with _programmable rules_ and cross-platform support. |
+| [**Menta CAPTCHA**](https://github.com/livrasand/mentacaptcha) |You need a bot protection solution that is lightweight and self-hosted—free from the limitations of platforms like Fly or Vercel, and devoid of any Google presence, tracking, telemetry, or annoying visual puzzles. |
+| [**git-ups**](https://github.com/livrasand/git-ups) | You need an uninterruptible power supply (UPS) extension for Git. It may be optional if you have a stable internet connection, but _not everyone has that privilege_. |
 
-
+Each project is built around the same idea: **software should give users more control, not take it away**. 
