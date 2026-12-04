@@ -51,6 +51,20 @@
     </picture>
   </a>
   &nbsp;&nbsp;
+  <a href="https://huggingface.co/livrasand" target="_blank" style="margin-right:10px">
+    <picture>
+      <source srcset="https://cdn.simpleicons.org/huggingface/FFFFFF" media="(prefers-color-scheme: dark)" />
+      <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/huggingface.svg" alt="huggingface" height="22px" width="22px" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://news.ycombinator.com/user?id=livrasand" target="_blank" style="margin-right:10px">
+    <picture>
+      <source srcset="https://cdn.simpleicons.org/ycombinator/FFFFFF" media="(prefers-color-scheme: dark)" />
+      <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/ycombinator.svg" alt="ycombinator" height="22px" width="22px" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
   <a href="https://x.com/livrasand" target="_blank" style="margin-right:10px">
     <picture>
       <source srcset="https://cdn.simpleicons.org/x/FFFFFF" media="(prefers-color-scheme: dark)" />
@@ -61,7 +75,7 @@
 
 </h1>
 
-I'm livrasand, fullstack developer from <img src="https://cdn-icons-png.flaticon.com/128/8635/8635653.png" width="13"/> <b>127.0.0.EARTH</b>, I build privacy-first tools for human sovereignty: from [gitGost](https://github.com/livrasand/gitGost) _(anonymous Git collaboration)_ to [Espresso](https://github.com/livrasand/espresso) _(a Git server on an ESP32)_. I love open-source projects that prioritize privacy, security and self-hosting. I don't track users, I don't write AI slop, and I build the alternatives I want to see in the world. I drink a lot of coffee and refuse to let the web become a place where we only rent software instead of owning it. ☕
+I'm livrasand, fullstack developer from <img src="https://cdn-icons-png.flaticon.com/128/8635/8635653.png" width="13"/> <b>127.0.0.EARTH</b>, I build privacy-first tools for human sovereignty. I love open-source projects that prioritize privacy, security and self-hosting. I don't track users, I don't write AI slop, and I build the alternatives I want to see in the world. I drink a lot of coffee and refuse to let the web become a place where we only rent software instead of owning it. ☕
 
 <picture>
   <source
